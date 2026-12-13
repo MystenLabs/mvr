@@ -33,25 +33,25 @@ futures = "0.3.31"
 tempfile = "3.20.0"
 
 # Main Sui Mono-repo
-sui-indexer-alt-metrics = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-mysten-metrics = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-telemetry-subscribers = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-sui-pg-db = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-move-core-types = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-sui-types = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-sui-package-resolver = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-sui-move-build = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-move-binary-format = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-sui-indexer-alt-framework = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-sui-rpc-api = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
-sui-field-count = { git = "https://github.com/MystenLabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8"}
-jsonrpc = { git = "https://github.com/mystenlabs/sui.git", rev = "9dc25070cf2ed18bcda1ebb095f39708638195a8" }
+sui-indexer-alt-metrics = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+mysten-metrics = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+telemetry-subscribers = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+sui-pg-db = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+move-core-types = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+sui-types = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+sui-package-resolver = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+sui-move-build = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+move-binary-format = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+sui-indexer-alt-framework = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+sui-rpc-api = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
+sui-field-count = { git = "https://github.com/MystenLabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07"}
+jsonrpc = { git = "https://github.com/mystenlabs/sui.git", rev = "dea419e6261ad8acfa94b580d45069d88f2fba07" }
 
 # fastcrypto (pinned to the same rev the Sui mono-repo uses, to avoid duplicate crypto types)
-fastcrypto = { git = "https://github.com/MystenLabs/fastcrypto", rev = "0a263279c31a45ba4bcd986a82b7e99c63ed16c0" }
+fastcrypto = { git = "https://github.com/MystenLabs/fastcrypto", rev = "d79dac236671980f20308b621b15264a4fa2ec16" }
 
 # New Rust SDK
-sui-sdk-types = { git = "https://github.com/MystenLabs/sui-rust-sdk", package = "sui-sdk-types", rev = "8c356d65b1c324590a3fd25990c382af308ea545", features = ["hash", "serde"] }
+sui-sdk-types = { git = "https://github.com/MystenLabs/sui-rust-sdk", package = "sui-sdk-types", rev = "e0130f12015041c2ae15cd57443fbee141d789e9", features = ["hash", "serde"] }
 
 # async-graphql (use same fork as sui to avoid version conflicts)
 async-graphql = { git = "https://github.com/amnn/async-graphql", branch = "v7.0.1-react-18-graphiql-4", features = ["dataloader"] }
